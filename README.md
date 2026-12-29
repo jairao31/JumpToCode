@@ -2,6 +2,10 @@
 
 A developer tool that lets you click any React component in your locally running app and instantly jump to its source code in VS Code.
 
+[![JumpToCode demo: hovering over a page title shows its component and file, and clicking it opens VS Code at that line](docs/demo.gif)](docs/demo.mp4)
+
+*Turn on click mode, pick a component, and VS Code opens its file at the right line. [Watch the full-quality video](docs/demo.mp4).*
+
 ## Features
 
 - Click any React component to open its source file
